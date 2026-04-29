@@ -1,0 +1,8 @@
+server:
+  port: 8080
+
+#DeepSeek?????
+deepseek:
+  api-key: "sk-ab1c27ad7e9d478d98b5760968c7e716"
+  api-url: "https://api.deepseek.com/chat/completions"
+  model: "deepseek-chat"
